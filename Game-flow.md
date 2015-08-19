@@ -1,1 +1,3 @@
-sd
+![Flow of the game](https://images.plurk.com/1IqXkSKYpS6oZBWjqv8qqW.jpg)
+
+The program will start from the "main game" page. User can start the game or look at the "about and help" in this page. The "About and help" page is a returniable page, which mean that after reading it, player is able to go back to the "main game". If the user wanted to start the game, the program will redirect the user to the "Game Lounge", a competitor will be assigned, then, the game will start in the "Game Board". During the game, if the user choose to quit the game, the program will bring the player back to the "main game". Else, the "Game result" will be shown to the player after the game end. Player can go back to the "main game" from the "game result".
