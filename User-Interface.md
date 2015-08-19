@@ -1,0 +1,1 @@
+![](http://people.clarkson.edu/~jmatthew/cs450.archive/cs450.fa2001/proj/battleship/images/battleship1.jpg)
