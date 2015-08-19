@@ -6,6 +6,6 @@ This screen shows how to select the ship. When the user right clicks the screen,
 The above screenshot shows the gameplay. The left graph shows the user's side and the right graph shows the enemy's side. The white dots are the attacks missed and the red dots are the attacks hit.
 
 
-Image Courtesy: Marshall Burns
-Neil Charland
+Image Courtesy: Marshall Burns,
+Neil Charland,
 Matthew Finlayson
