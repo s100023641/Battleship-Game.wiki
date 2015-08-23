@@ -1,4 +1,4 @@
-# the assets are needed for our project : 
+# assets are needed for our project : 
 1.font
 2. sound
 3. images ![a ship image](battleship-target-1-small300.gif)
