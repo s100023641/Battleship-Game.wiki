@@ -11,5 +11,4 @@
   You trying to be the first who would like to sink all 5 of your opponent's ships.
 ### How to  play the game
 
-basically the game of battleship is  
-basic game of Battleship except: 0 On your turn, call out 5 different shots. As you call out each shot, mark it with a white peg in your target grid. At the end of your salvo of 5 shots, your opponent announces which shots were hits and which ships were hit. Your mission is to destroy the enemy fleet! Play against the computer and try to sink all of its battleships before it sinks all of yours. The first player to sink all of the opponent's ships wins.
+To play the game 'Battleship', there are rules you must follow. The game starts with each player beginning on zero. When it is your turn, you must call out 5 different shots. As you call out each shot, you have to mark your target grid with a white peg. After your turn of calling out your 5 shots, your opponent then calls out which ships were hits and which ships were misses. Your aim of the game is to destroy your enemy's ships fleet. Try to sink all of your opponent's battleships before it sinks yours! The first player to sink all of the opponents ships wins the game!
