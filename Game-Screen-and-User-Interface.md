@@ -1,4 +1,4 @@
-![](https://scontent-lax3-1.xx.fbcdn.net/hphotos-xpt1/v/t1.0-9/11924908_1023293867701427_7504143904805993586_n.jpg?oh=742362515ae169272a52f46be98c44f2&oe=56783B35)
+![](https://scontent-lax3-1.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/10402894_1030354530328694_1041965778472751715_n.jpg?oh=c96021c58c624adc52007a24dd7b50a8&oe=56751BED)
 This is the inital screen seen upon startup of the program. Here the user will place the ships on the left side of the graph. The player will also see attacks against himself drawn on that side of the screen when he begins to cross fire with the enemy. Finally his attacks will be shown on the right hand of the screen, the second graph.
 ![](https://scontent-lax3-1.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/11887855_1023293871034760_3656734452863559370_n.jpg?oh=52a4a4995de99113cf0c8354e8b32cf6&oe=56792F3A)
 This screen shows how to select the ship. When the user right clicks the screen, it will show the game menu and the list of ships that can be selected. This way he can select the ship he wants and left click the ship which he wants to select.
