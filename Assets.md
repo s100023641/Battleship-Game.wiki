@@ -1,9 +1,9 @@
 # assets are needed for our project : 
-1.**font   **/ we need a font for readability. so you can make the game most attractive and usable , aslo to represent the style of your game. 
+1. font  / we need a font for readability. so you can make the game most attractive and usable , aslo to represent the style of your game. 
 The font will be used; Pacifico http://www.fontsquirrel.com/fonts/pacifico, Quirky Note and Glamor . so these three fonts will be our choice to use for our game.
   
-2. **sound **/ sound and music are important as an element of gaming. sound can be also used to inform players. for instance, when a player has a power-up the audio might change until the power is gone.     
-3. **images ** 
+2. sound / sound and music are important as an element of gaming. sound can be also used to inform players. for instance, when a player has a power-up the audio might change until the power is gone.     
+3. images  
 4. runners of red pegs
 5. runners of white pegs
 6. some of the plastic ships
